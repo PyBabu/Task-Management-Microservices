@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 from database import engine, Base, SessionLocal
 import models
 import httpx
+from rabbitmq_connection import channel
 
 Base.metadata.create_all(bind=engine)
 
